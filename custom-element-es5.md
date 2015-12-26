@@ -15,11 +15,6 @@ make build module=common // for using with node
 
 ##### Description
 ```js
-let Foo: HTMLElement = CustomElement.register(Foo: Function, Element = HTMLElement);
-// if no Element passed as last parameter default is HTMLElement
-console.log(Foo.prototype instanceof HTMLElement) // logs true
-```
-```js
 
 var CustomElement = require('src/libs/customelement');
 
